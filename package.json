@@ -104,7 +104,7 @@
     "@types/node": "^11.9.0",
     "@types/secp256k1": "^4.0.1",
     "husky": "^2.1.0",
-    "karma": "^5.0.2",
+    "karma": "^6.4.4",
     "karma-chrome-launcher": "^2.0.0",
     "karma-firefox-launcher": "^1.0.0",
     "karma-mocha": "^2.0.0",
